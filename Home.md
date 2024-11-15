@@ -1,1 +1,1 @@
-Welcome to the Team27_Android wiki!
+Together Pet Wiki_Android입니다
